@@ -1,0 +1,6161 @@
+{
+  "session_id": "sesion_20251028_170753",
+  "timestamp_inicio": "2025-10-28T17:07:53.399381",
+  "video_analizado": "WhatsApp Video 2025-10-20 at 19.56.50.mp4",
+  "configuracion_usada": {
+    "intervalo_analisis_ms": 1000,
+    "umbral_confianza": 0.05,
+    "priorizar_emociones": [],
+    "alertas_especiales": [],
+    "guardar_frames": true
+  },
+  "datos_personales": {
+    "nombre": "",
+    "edad": 5,
+    "diagnostico": "",
+    "rol_usuario": "Padre/Madre",
+    "contexto_video": ""
+  },
+  "etapas_completadas": [
+    "analisis_emociones",
+    "analisis_audio",
+    "recomendaciones_genericas",
+    "recomendaciones_ia",
+    "evaluacion_alertas"
+  ],
+  "errores": [
+    "'GeneradorInformes' object has no attribute 'generar_histograma_emociones'"
+  ],
+  "emociones": [
+    {
+      "frame_id": 87,
+      "timestamp": "20251028_170753_835",
+      "tiempo_video": 2.9050522648083623,
+      "num_faces": 1,
+      "emociones": [
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.3982929494263237,
+          "high_confidence": false,
+          "frame_id": 87,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:53.892494",
+          "rostro_id": 0,
+          "bbox": [
+            "28",
+            "18",
+            "63",
+            "63"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.17488638693207473,
+          "high_confidence": false,
+          "frame_id": 87,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:53.892494",
+          "rostro_id": 0,
+          "bbox": [
+            "28",
+            "18",
+            "63",
+            "63"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.12067448866889867,
+          "high_confidence": false,
+          "frame_id": 87,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:53.892494",
+          "rostro_id": 0,
+          "bbox": [
+            "28",
+            "18",
+            "63",
+            "63"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.1012216519081708,
+          "high_confidence": false,
+          "frame_id": 87,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:53.892494",
+          "rostro_id": 0,
+          "bbox": [
+            "28",
+            "18",
+            "63",
+            "63"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.09965877280527159,
+          "high_confidence": false,
+          "frame_id": 87,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:53.892494",
+          "rostro_id": 0,
+          "bbox": [
+            "28",
+            "18",
+            "63",
+            "63"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.0528764829598768,
+          "high_confidence": false,
+          "frame_id": 87,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:53.892494",
+          "rostro_id": 0,
+          "bbox": [
+            "28",
+            "18",
+            "63",
+            "63"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.05238926729938382,
+          "high_confidence": false,
+          "frame_id": 87,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:53.892494",
+          "rostro_id": 0,
+          "bbox": [
+            "28",
+            "18",
+            "63",
+            "63"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.3982929494263237,
+              "high_confidence": false,
+              "frame_id": 87,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:53.892494"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.17488638693207473,
+              "high_confidence": false,
+              "frame_id": 87,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:53.892494"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.12067448866889867,
+              "high_confidence": false,
+              "frame_id": 87,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:53.892494"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.1012216519081708,
+              "high_confidence": false,
+              "frame_id": 87,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:53.892494"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.09965877280527159,
+              "high_confidence": false,
+              "frame_id": 87,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:53.892494"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.0528764829598768,
+              "high_confidence": false,
+              "frame_id": 87,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:53.892494"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.05238926729938382,
+              "high_confidence": false,
+              "frame_id": 87,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:53.892494"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "happy",
+            "emotion_es": "Feliz",
+            "confidence": 0.3982929494263237,
+            "high_confidence": false,
+            "frame_id": 87,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:53.892494"
+          },
+          "num_emociones_detectadas": 7,
+          "frame_id": 87,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:53.892494",
+          "image_size": [
+            75,
+            75
+          ],
+          "distribucion_completa": {
+            "happy": 0.3982929494263237,
+            "sad": 0.0528764829598768,
+            "angry": 0.09965877280527159,
+            "neutral": 0.05238926729938382,
+            "surprise": 0.1012216519081708,
+            "disgust": 0.12067448866889867,
+            "fear": 0.17488638693207473
+          },
+          "bbox": [
+            "28",
+            "18",
+            "63",
+            "63"
+          ],
+          "area": "3969"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000087_20251028_170753_835.jpg",
+      "total_emociones_detectadas": 7
+    },
+    {
+      "frame_id": 116,
+      "timestamp": "20251028_170753_964",
+      "tiempo_video": 3.873403019744483,
+      "num_faces": 2,
+      "emociones": [
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.3825905685469612,
+          "high_confidence": false,
+          "frame_id": 116,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "rostro_id": 0,
+          "bbox": [
+            "183",
+            "108",
+            "198",
+            "198"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.16908916646220182,
+          "high_confidence": false,
+          "frame_id": 116,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "rostro_id": 0,
+          "bbox": [
+            "183",
+            "108",
+            "198",
+            "198"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.14502740103457,
+          "high_confidence": false,
+          "frame_id": 116,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "rostro_id": 0,
+          "bbox": [
+            "183",
+            "108",
+            "198",
+            "198"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.126875160399125,
+          "high_confidence": false,
+          "frame_id": 116,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "rostro_id": 0,
+          "bbox": [
+            "183",
+            "108",
+            "198",
+            "198"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.10706790089030292,
+          "high_confidence": false,
+          "frame_id": 116,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "rostro_id": 0,
+          "bbox": [
+            "183",
+            "108",
+            "198",
+            "198"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.050680858415621984,
+          "high_confidence": false,
+          "frame_id": 116,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "rostro_id": 0,
+          "bbox": [
+            "183",
+            "108",
+            "198",
+            "198"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.3799657034563741,
+          "high_confidence": false,
+          "frame_id": 116,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "rostro_id": 1,
+          "bbox": [
+            "399",
+            "295",
+            "70",
+            "70"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.17238236672062776,
+          "high_confidence": false,
+          "frame_id": 116,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "rostro_id": 1,
+          "bbox": [
+            "399",
+            "295",
+            "70",
+            "70"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.12930849793635174,
+          "high_confidence": false,
+          "frame_id": 116,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "rostro_id": 1,
+          "bbox": [
+            "399",
+            "295",
+            "70",
+            "70"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.12510894751044568,
+          "high_confidence": false,
+          "frame_id": 116,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "rostro_id": 1,
+          "bbox": [
+            "399",
+            "295",
+            "70",
+            "70"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.08475519343747273,
+          "high_confidence": false,
+          "frame_id": 116,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "rostro_id": 1,
+          "bbox": [
+            "399",
+            "295",
+            "70",
+            "70"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.07362309349136628,
+          "high_confidence": false,
+          "frame_id": 116,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "rostro_id": 1,
+          "bbox": [
+            "399",
+            "295",
+            "70",
+            "70"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.3825905685469612,
+              "high_confidence": false,
+              "frame_id": 116,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.029840"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.16908916646220182,
+              "high_confidence": false,
+              "frame_id": 116,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.029840"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.14502740103457,
+              "high_confidence": false,
+              "frame_id": 116,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.029840"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.126875160399125,
+              "high_confidence": false,
+              "frame_id": 116,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.029840"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.10706790089030292,
+              "high_confidence": false,
+              "frame_id": 116,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.029840"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.050680858415621984,
+              "high_confidence": false,
+              "frame_id": 116,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.029840"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "neutral",
+            "emotion_es": "Neutro",
+            "confidence": 0.3825905685469612,
+            "high_confidence": false,
+            "frame_id": 116,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:54.029840"
+          },
+          "num_emociones_detectadas": 6,
+          "frame_id": 116,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "image_size": [
+            236,
+            236
+          ],
+          "distribucion_completa": {
+            "happy": 0.126875160399125,
+            "sad": 0.10706790089030292,
+            "angry": 0.16908916646220182,
+            "neutral": 0.3825905685469612,
+            "surprise": 0.14502740103457,
+            "disgust": 0.018668944251217148,
+            "fear": 0.050680858415621984
+          },
+          "bbox": [
+            "183",
+            "108",
+            "198",
+            "198"
+          ],
+          "area": "39204"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.3799657034563741,
+              "high_confidence": false,
+              "frame_id": 116,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.029840"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.17238236672062776,
+              "high_confidence": false,
+              "frame_id": 116,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.029840"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.12930849793635174,
+              "high_confidence": false,
+              "frame_id": 116,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.029840"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.12510894751044568,
+              "high_confidence": false,
+              "frame_id": 116,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.029840"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.08475519343747273,
+              "high_confidence": false,
+              "frame_id": 116,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.029840"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.07362309349136628,
+              "high_confidence": false,
+              "frame_id": 116,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.029840"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "neutral",
+            "emotion_es": "Neutro",
+            "confidence": 0.3799657034563741,
+            "high_confidence": false,
+            "frame_id": 116,
+            "face_id": 1,
+            "timestamp": "2025-10-28T17:07:54.029840"
+          },
+          "num_emociones_detectadas": 6,
+          "frame_id": 116,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.029840",
+          "image_size": [
+            84,
+            84
+          ],
+          "distribucion_completa": {
+            "happy": 0.08475519343747273,
+            "sad": 0.12510894751044568,
+            "angry": 0.12930849793635174,
+            "neutral": 0.3799657034563741,
+            "surprise": 0.07362309349136628,
+            "disgust": 0.17238236672062776,
+            "fear": 0.03485619744736162
+          },
+          "bbox": [
+            "399",
+            "295",
+            "70",
+            "70"
+          ],
+          "area": "4900"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000116_20251028_170753_964.jpg",
+      "total_emociones_detectadas": 12
+    },
+    {
+      "frame_id": 145,
+      "timestamp": "20251028_170754_095",
+      "tiempo_video": 4.841753774680604,
+      "num_faces": 1,
+      "emociones": [
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.33097586739003465,
+          "high_confidence": false,
+          "frame_id": 145,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.161109",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "155",
+            "198",
+            "198"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.15993363002347696,
+          "high_confidence": false,
+          "frame_id": 145,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.161109",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "155",
+            "198",
+            "198"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.15404511758823397,
+          "high_confidence": false,
+          "frame_id": 145,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.161109",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "155",
+            "198",
+            "198"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.13077179545561685,
+          "high_confidence": false,
+          "frame_id": 145,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.161109",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "155",
+            "198",
+            "198"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.08986678304101807,
+          "high_confidence": false,
+          "frame_id": 145,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.161109",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "155",
+            "198",
+            "198"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.08011921589423825,
+          "high_confidence": false,
+          "frame_id": 145,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.161109",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "155",
+            "198",
+            "198"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.05428759060738123,
+          "high_confidence": false,
+          "frame_id": 145,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.161109",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "155",
+            "198",
+            "198"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.33097586739003465,
+              "high_confidence": false,
+              "frame_id": 145,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.161109"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.15993363002347696,
+              "high_confidence": false,
+              "frame_id": 145,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.161109"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.15404511758823397,
+              "high_confidence": false,
+              "frame_id": 145,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.161109"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.13077179545561685,
+              "high_confidence": false,
+              "frame_id": 145,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.161109"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.08986678304101807,
+              "high_confidence": false,
+              "frame_id": 145,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.161109"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.08011921589423825,
+              "high_confidence": false,
+              "frame_id": 145,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.161109"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.05428759060738123,
+              "high_confidence": false,
+              "frame_id": 145,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.161109"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "disgust",
+            "emotion_es": "Disgustado",
+            "confidence": 0.33097586739003465,
+            "high_confidence": false,
+            "frame_id": 145,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:54.161109"
+          },
+          "num_emociones_detectadas": 7,
+          "frame_id": 145,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.161109",
+          "image_size": [
+            236,
+            236
+          ],
+          "distribucion_completa": {
+            "happy": 0.08011921589423825,
+            "sad": 0.05428759060738123,
+            "angry": 0.15993363002347696,
+            "neutral": 0.15404511758823397,
+            "surprise": 0.08986678304101807,
+            "disgust": 0.33097586739003465,
+            "fear": 0.13077179545561685
+          },
+          "bbox": [
+            "171",
+            "155",
+            "198",
+            "198"
+          ],
+          "area": "39204"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000145_20251028_170754_095.jpg",
+      "total_emociones_detectadas": 7
+    },
+    {
+      "frame_id": 174,
+      "timestamp": "20251028_170754_234",
+      "tiempo_video": 5.810104529616725,
+      "num_faces": 1,
+      "emociones": [
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.42220873141943094,
+          "high_confidence": false,
+          "frame_id": 174,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.298961",
+          "rostro_id": 0,
+          "bbox": [
+            "392",
+            "15",
+            "83",
+            "83"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.19680813791053858,
+          "high_confidence": false,
+          "frame_id": 174,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.298961",
+          "rostro_id": 0,
+          "bbox": [
+            "392",
+            "15",
+            "83",
+            "83"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.16721406711306494,
+          "high_confidence": false,
+          "frame_id": 174,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.298961",
+          "rostro_id": 0,
+          "bbox": [
+            "392",
+            "15",
+            "83",
+            "83"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.09705921591159848,
+          "high_confidence": false,
+          "frame_id": 174,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.298961",
+          "rostro_id": 0,
+          "bbox": [
+            "392",
+            "15",
+            "83",
+            "83"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.054715129029719374,
+          "high_confidence": false,
+          "frame_id": 174,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.298961",
+          "rostro_id": 0,
+          "bbox": [
+            "392",
+            "15",
+            "83",
+            "83"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.42220873141943094,
+              "high_confidence": false,
+              "frame_id": 174,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.298961"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.19680813791053858,
+              "high_confidence": false,
+              "frame_id": 174,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.298961"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.16721406711306494,
+              "high_confidence": false,
+              "frame_id": 174,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.298961"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.09705921591159848,
+              "high_confidence": false,
+              "frame_id": 174,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.298961"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.054715129029719374,
+              "high_confidence": false,
+              "frame_id": 174,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.298961"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "fear",
+            "emotion_es": "Temeroso",
+            "confidence": 0.42220873141943094,
+            "high_confidence": false,
+            "frame_id": 174,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:54.298961"
+          },
+          "num_emociones_detectadas": 5,
+          "frame_id": 174,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.298961",
+          "image_size": [
+            99,
+            96
+          ],
+          "distribucion_completa": {
+            "happy": 0.054715129029719374,
+            "sad": 0.09705921591159848,
+            "angry": 0.16721406711306494,
+            "neutral": 0.19680813791053858,
+            "surprise": 0.03732799946340814,
+            "disgust": 0.024666719152239457,
+            "fear": 0.42220873141943094
+          },
+          "bbox": [
+            "392",
+            "15",
+            "83",
+            "83"
+          ],
+          "area": "6889"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000174_20251028_170754_234.jpg",
+      "total_emociones_detectadas": 5
+    },
+    {
+      "frame_id": 203,
+      "timestamp": "20251028_170754_363",
+      "tiempo_video": 6.778455284552845,
+      "num_faces": 1,
+      "emociones": [
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.3431893098726689,
+          "high_confidence": false,
+          "frame_id": 203,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.431660",
+          "rostro_id": 0,
+          "bbox": [
+            "140",
+            "76",
+            "59",
+            "59"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.16761143199608247,
+          "high_confidence": false,
+          "frame_id": 203,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.431660",
+          "rostro_id": 0,
+          "bbox": [
+            "140",
+            "76",
+            "59",
+            "59"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.155940342168278,
+          "high_confidence": false,
+          "frame_id": 203,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.431660",
+          "rostro_id": 0,
+          "bbox": [
+            "140",
+            "76",
+            "59",
+            "59"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.1179383967027634,
+          "high_confidence": false,
+          "frame_id": 203,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.431660",
+          "rostro_id": 0,
+          "bbox": [
+            "140",
+            "76",
+            "59",
+            "59"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.10643412107052316,
+          "high_confidence": false,
+          "frame_id": 203,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.431660",
+          "rostro_id": 0,
+          "bbox": [
+            "140",
+            "76",
+            "59",
+            "59"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.10256676001109222,
+          "high_confidence": false,
+          "frame_id": 203,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.431660",
+          "rostro_id": 0,
+          "bbox": [
+            "140",
+            "76",
+            "59",
+            "59"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.3431893098726689,
+              "high_confidence": false,
+              "frame_id": 203,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.431660"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.16761143199608247,
+              "high_confidence": false,
+              "frame_id": 203,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.431660"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.155940342168278,
+              "high_confidence": false,
+              "frame_id": 203,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.431660"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.1179383967027634,
+              "high_confidence": false,
+              "frame_id": 203,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.431660"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.10643412107052316,
+              "high_confidence": false,
+              "frame_id": 203,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.431660"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.10256676001109222,
+              "high_confidence": false,
+              "frame_id": 203,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.431660"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "fear",
+            "emotion_es": "Temeroso",
+            "confidence": 0.3431893098726689,
+            "high_confidence": false,
+            "frame_id": 203,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:54.431660"
+          },
+          "num_emociones_detectadas": 6,
+          "frame_id": 203,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.431660",
+          "image_size": [
+            69,
+            69
+          ],
+          "distribucion_completa": {
+            "happy": 0.1179383967027634,
+            "sad": 0.155940342168278,
+            "angry": 0.10256676001109222,
+            "neutral": 0.10643412107052316,
+            "surprise": 0.006319638178591903,
+            "disgust": 0.16761143199608247,
+            "fear": 0.3431893098726689
+          },
+          "bbox": [
+            "140",
+            "76",
+            "59",
+            "59"
+          ],
+          "area": "3481"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000203_20251028_170754_363.jpg",
+      "total_emociones_detectadas": 6
+    },
+    {
+      "frame_id": 232,
+      "timestamp": "20251028_170754_488",
+      "tiempo_video": 7.746806039488966,
+      "num_faces": 3,
+      "emociones": [
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.3697716164383087,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.554375",
+          "rostro_id": 0,
+          "bbox": [
+            "45",
+            "108",
+            "46",
+            "46"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.16324601012925508,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.554375",
+          "rostro_id": 0,
+          "bbox": [
+            "45",
+            "108",
+            "46",
+            "46"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.16014877951216133,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.554375",
+          "rostro_id": 0,
+          "bbox": [
+            "45",
+            "108",
+            "46",
+            "46"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.15157583634991312,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.554375",
+          "rostro_id": 0,
+          "bbox": [
+            "45",
+            "108",
+            "46",
+            "46"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.09275043086531103,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.554375",
+          "rostro_id": 0,
+          "bbox": [
+            "45",
+            "108",
+            "46",
+            "46"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.05244700748991618,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.554375",
+          "rostro_id": 0,
+          "bbox": [
+            "45",
+            "108",
+            "46",
+            "46"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.5445418228363039,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.554375",
+          "rostro_id": 1,
+          "bbox": [
+            "225",
+            "77",
+            "59",
+            "59"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.15572102103624116,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.554375",
+          "rostro_id": 1,
+          "bbox": [
+            "225",
+            "77",
+            "59",
+            "59"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.09899716171111377,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.554375",
+          "rostro_id": 1,
+          "bbox": [
+            "225",
+            "77",
+            "59",
+            "59"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.0828175117876262,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.554375",
+          "rostro_id": 1,
+          "bbox": [
+            "225",
+            "77",
+            "59",
+            "59"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.07372181326204871,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.554375",
+          "rostro_id": 1,
+          "bbox": [
+            "225",
+            "77",
+            "59",
+            "59"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.3606279564468725,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.557123",
+          "rostro_id": 2,
+          "bbox": [
+            "199",
+            "223",
+            "157",
+            "157"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.1705989170418091,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.557506",
+          "rostro_id": 2,
+          "bbox": [
+            "199",
+            "223",
+            "157",
+            "157"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.13272079601307193,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.557506",
+          "rostro_id": 2,
+          "bbox": [
+            "199",
+            "223",
+            "157",
+            "157"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.10124851288850294,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.557506",
+          "rostro_id": 2,
+          "bbox": [
+            "199",
+            "223",
+            "157",
+            "157"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.0954960332046857,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.557506",
+          "rostro_id": 2,
+          "bbox": [
+            "199",
+            "223",
+            "157",
+            "157"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.07107207431874901,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.557506",
+          "rostro_id": 2,
+          "bbox": [
+            "199",
+            "223",
+            "157",
+            "157"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.06823571008630877,
+          "high_confidence": false,
+          "frame_id": 232,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.557506",
+          "rostro_id": 2,
+          "bbox": [
+            "199",
+            "223",
+            "157",
+            "157"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.3697716164383087,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.554375"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.16324601012925508,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.554375"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.16014877951216133,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.554375"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.15157583634991312,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.554375"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.09275043086531103,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.554375"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.05244700748991618,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.554375"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "fear",
+            "emotion_es": "Temeroso",
+            "confidence": 0.3697716164383087,
+            "high_confidence": false,
+            "frame_id": 232,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:54.554375"
+          },
+          "num_emociones_detectadas": 6,
+          "frame_id": 232,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.554375",
+          "image_size": [
+            54,
+            54
+          ],
+          "distribucion_completa": {
+            "happy": 0.16324601012925508,
+            "sad": 0.05244700748991618,
+            "angry": 0.010060319215134566,
+            "neutral": 0.16014877951216133,
+            "surprise": 0.15157583634991312,
+            "disgust": 0.09275043086531103,
+            "fear": 0.3697716164383087
+          },
+          "bbox": [
+            "45",
+            "108",
+            "46",
+            "46"
+          ],
+          "area": "2116"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.5445418228363039,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.554375"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.15572102103624116,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.554375"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.09899716171111377,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.554375"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.0828175117876262,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.554375"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.07372181326204871,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.554375"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "happy",
+            "emotion_es": "Feliz",
+            "confidence": 0.5445418228363039,
+            "high_confidence": false,
+            "frame_id": 232,
+            "face_id": 1,
+            "timestamp": "2025-10-28T17:07:54.554375"
+          },
+          "num_emociones_detectadas": 5,
+          "frame_id": 232,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.554375",
+          "image_size": [
+            69,
+            69
+          ],
+          "distribucion_completa": {
+            "happy": 0.5445418228363039,
+            "sad": 0.0828175117876262,
+            "angry": 0.006843067997023973,
+            "neutral": 0.037357601369642265,
+            "surprise": 0.07372181326204871,
+            "disgust": 0.09899716171111377,
+            "fear": 0.15572102103624116
+          },
+          "bbox": [
+            "225",
+            "77",
+            "59",
+            "59"
+          ],
+          "area": "3481"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.3606279564468725,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.557123"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.1705989170418091,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.557506"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.13272079601307193,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.557506"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.10124851288850294,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.557506"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.0954960332046857,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.557506"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.07107207431874901,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.557506"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.06823571008630877,
+              "high_confidence": false,
+              "frame_id": 232,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.557506"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "fear",
+            "emotion_es": "Temeroso",
+            "confidence": 0.3606279564468725,
+            "high_confidence": false,
+            "frame_id": 232,
+            "face_id": 2,
+            "timestamp": "2025-10-28T17:07:54.557123"
+          },
+          "num_emociones_detectadas": 7,
+          "frame_id": 232,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.557506",
+          "image_size": [
+            187,
+            187
+          ],
+          "distribucion_completa": {
+            "happy": 0.06823571008630877,
+            "sad": 0.13272079601307193,
+            "angry": 0.0954960332046857,
+            "neutral": 0.10124851288850294,
+            "surprise": 0.1705989170418091,
+            "disgust": 0.07107207431874901,
+            "fear": 0.3606279564468725
+          },
+          "bbox": [
+            "199",
+            "223",
+            "157",
+            "157"
+          ],
+          "area": "24649"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000232_20251028_170754_488.jpg",
+      "total_emociones_detectadas": 18
+    },
+    {
+      "frame_id": 261,
+      "timestamp": "20251028_170754_619",
+      "tiempo_video": 8.715156794425088,
+      "num_faces": 1,
+      "emociones": [
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.47112269618225994,
+          "high_confidence": false,
+          "frame_id": 261,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.684819",
+          "rostro_id": 0,
+          "bbox": [
+            "130",
+            "182",
+            "186",
+            "186"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.2245275873681498,
+          "high_confidence": false,
+          "frame_id": 261,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.684819",
+          "rostro_id": 0,
+          "bbox": [
+            "130",
+            "182",
+            "186",
+            "186"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.1274210131498907,
+          "high_confidence": false,
+          "frame_id": 261,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.684819",
+          "rostro_id": 0,
+          "bbox": [
+            "130",
+            "182",
+            "186",
+            "186"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.0768204493820494,
+          "high_confidence": false,
+          "frame_id": 261,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.684819",
+          "rostro_id": 0,
+          "bbox": [
+            "130",
+            "182",
+            "186",
+            "186"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.06599991944575896,
+          "high_confidence": false,
+          "frame_id": 261,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.684819",
+          "rostro_id": 0,
+          "bbox": [
+            "130",
+            "182",
+            "186",
+            "186"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.47112269618225994,
+              "high_confidence": false,
+              "frame_id": 261,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.684819"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.2245275873681498,
+              "high_confidence": false,
+              "frame_id": 261,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.684819"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.1274210131498907,
+              "high_confidence": false,
+              "frame_id": 261,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.684819"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.0768204493820494,
+              "high_confidence": false,
+              "frame_id": 261,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.684819"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.06599991944575896,
+              "high_confidence": false,
+              "frame_id": 261,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.684819"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "neutral",
+            "emotion_es": "Neutro",
+            "confidence": 0.47112269618225994,
+            "high_confidence": false,
+            "frame_id": 261,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:54.684819"
+          },
+          "num_emociones_detectadas": 5,
+          "frame_id": 261,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.684819",
+          "image_size": [
+            222,
+            222
+          ],
+          "distribucion_completa": {
+            "happy": 0.1274210131498907,
+            "sad": 0.0768204493820494,
+            "angry": 0.028567168607670886,
+            "neutral": 0.47112269618225994,
+            "surprise": 0.06599991944575896,
+            "disgust": 0.2245275873681498,
+            "fear": 0.005541165864220364
+          },
+          "bbox": [
+            "130",
+            "182",
+            "186",
+            "186"
+          ],
+          "area": "34596"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000261_20251028_170754_619.jpg",
+      "total_emociones_detectadas": 5
+    },
+    {
+      "frame_id": 290,
+      "timestamp": "20251028_170754_749",
+      "tiempo_video": 9.683507549361208,
+      "num_faces": 4,
+      "emociones": [
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.39228748283778114,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 0,
+          "bbox": [
+            "25",
+            "51",
+            "51",
+            "51"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.15166685773702962,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 0,
+          "bbox": [
+            "25",
+            "51",
+            "51",
+            "51"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.12826981301874943,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 0,
+          "bbox": [
+            "25",
+            "51",
+            "51",
+            "51"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.12060843644774763,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 0,
+          "bbox": [
+            "25",
+            "51",
+            "51",
+            "51"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.09562963040535495,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 0,
+          "bbox": [
+            "25",
+            "51",
+            "51",
+            "51"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.0871468368219664,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 0,
+          "bbox": [
+            "25",
+            "51",
+            "51",
+            "51"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.3435555650934788,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 1,
+          "bbox": [
+            "370",
+            "79",
+            "53",
+            "53"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.1580324767360235,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 1,
+          "bbox": [
+            "370",
+            "79",
+            "53",
+            "53"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.14188657284805692,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 1,
+          "bbox": [
+            "370",
+            "79",
+            "53",
+            "53"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.1415809650649362,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 1,
+          "bbox": [
+            "370",
+            "79",
+            "53",
+            "53"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.08587297962056349,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 1,
+          "bbox": [
+            "370",
+            "79",
+            "53",
+            "53"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.07182534061130261,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 1,
+          "bbox": [
+            "370",
+            "79",
+            "53",
+            "53"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.057246100025638506,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 1,
+          "bbox": [
+            "370",
+            "79",
+            "53",
+            "53"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.39025346478608053,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 2,
+          "bbox": [
+            "123",
+            "177",
+            "221",
+            "221"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.15177214667648908,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 2,
+          "bbox": [
+            "123",
+            "177",
+            "221",
+            "221"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.13358442174687676,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 2,
+          "bbox": [
+            "123",
+            "177",
+            "221",
+            "221"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.10782203719678672,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 2,
+          "bbox": [
+            "123",
+            "177",
+            "221",
+            "221"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.08183227112008323,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 2,
+          "bbox": [
+            "123",
+            "177",
+            "221",
+            "221"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.06931461432846617,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 2,
+          "bbox": [
+            "123",
+            "177",
+            "221",
+            "221"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.06542104414521749,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 2,
+          "bbox": [
+            "123",
+            "177",
+            "221",
+            "221"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.4936144891126655,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 3,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 3,
+          "bbox": [
+            "145",
+            "364",
+            "163",
+            "163"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.18475119054432548,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 3,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 3,
+          "bbox": [
+            "145",
+            "364",
+            "163",
+            "163"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.17493878505510188,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 3,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 3,
+          "bbox": [
+            "145",
+            "364",
+            "163",
+            "163"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.08090104075495295,
+          "high_confidence": false,
+          "frame_id": 290,
+          "face_id": 3,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "rostro_id": 3,
+          "bbox": [
+            "145",
+            "364",
+            "163",
+            "163"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.39228748283778114,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.15166685773702962,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.12826981301874943,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.12060843644774763,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.09562963040535495,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.0871468368219664,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "neutral",
+            "emotion_es": "Neutro",
+            "confidence": 0.39228748283778114,
+            "high_confidence": false,
+            "frame_id": 290,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:54.808472"
+          },
+          "num_emociones_detectadas": 6,
+          "frame_id": 290,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "image_size": [
+            61,
+            61
+          ],
+          "distribucion_completa": {
+            "happy": 0.12060843644774763,
+            "sad": 0.0871468368219664,
+            "angry": 0.12826981301874943,
+            "neutral": 0.39228748283778114,
+            "surprise": 0.024390942731370824,
+            "disgust": 0.15166685773702962,
+            "fear": 0.09562963040535495
+          },
+          "bbox": [
+            "25",
+            "51",
+            "51",
+            "51"
+          ],
+          "area": "2601"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.3435555650934788,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.1580324767360235,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.14188657284805692,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.1415809650649362,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.08587297962056349,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.07182534061130261,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.057246100025638506,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "sad",
+            "emotion_es": "Triste",
+            "confidence": 0.3435555650934788,
+            "high_confidence": false,
+            "frame_id": 290,
+            "face_id": 1,
+            "timestamp": "2025-10-28T17:07:54.808472"
+          },
+          "num_emociones_detectadas": 7,
+          "frame_id": 290,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "image_size": [
+            63,
+            63
+          ],
+          "distribucion_completa": {
+            "happy": 0.1580324767360235,
+            "sad": 0.3435555650934788,
+            "angry": 0.08587297962056349,
+            "neutral": 0.07182534061130261,
+            "surprise": 0.14188657284805692,
+            "disgust": 0.057246100025638506,
+            "fear": 0.1415809650649362
+          },
+          "bbox": [
+            "370",
+            "79",
+            "53",
+            "53"
+          ],
+          "area": "2809"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.39025346478608053,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.15177214667648908,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.13358442174687676,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.10782203719678672,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.08183227112008323,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.06931461432846617,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.06542104414521749,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "happy",
+            "emotion_es": "Feliz",
+            "confidence": 0.39025346478608053,
+            "high_confidence": false,
+            "frame_id": 290,
+            "face_id": 2,
+            "timestamp": "2025-10-28T17:07:54.808472"
+          },
+          "num_emociones_detectadas": 7,
+          "frame_id": 290,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "image_size": [
+            265,
+            265
+          ],
+          "distribucion_completa": {
+            "happy": 0.39025346478608053,
+            "sad": 0.13358442174687676,
+            "angry": 0.10782203719678672,
+            "neutral": 0.15177214667648908,
+            "surprise": 0.06931461432846617,
+            "disgust": 0.08183227112008323,
+            "fear": 0.06542104414521749
+          },
+          "bbox": [
+            "123",
+            "177",
+            "221",
+            "221"
+          ],
+          "area": "48841"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.4936144891126655,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 3,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.18475119054432548,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 3,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.17493878505510188,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 3,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.08090104075495295,
+              "high_confidence": false,
+              "frame_id": 290,
+              "face_id": 3,
+              "timestamp": "2025-10-28T17:07:54.808472"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "angry",
+            "emotion_es": "Enojado",
+            "confidence": 0.4936144891126655,
+            "high_confidence": false,
+            "frame_id": 290,
+            "face_id": 3,
+            "timestamp": "2025-10-28T17:07:54.808472"
+          },
+          "num_emociones_detectadas": 4,
+          "frame_id": 290,
+          "face_id": 3,
+          "timestamp": "2025-10-28T17:07:54.808472",
+          "image_size": [
+            195,
+            195
+          ],
+          "distribucion_completa": {
+            "happy": 0.0296008986588926,
+            "sad": 0.17493878505510188,
+            "angry": 0.4936144891126655,
+            "neutral": 0.18475119054432548,
+            "surprise": 0.022888073727323932,
+            "disgust": 0.08090104075495295,
+            "fear": 0.013305522146737712
+          },
+          "bbox": [
+            "145",
+            "364",
+            "163",
+            "163"
+          ],
+          "area": "26569"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000290_20251028_170754_749.jpg",
+      "total_emociones_detectadas": 24
+    },
+    {
+      "frame_id": 319,
+      "timestamp": "20251028_170754_880",
+      "tiempo_video": 10.65185830429733,
+      "num_faces": 2,
+      "emociones": [
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.401779745710683,
+          "high_confidence": false,
+          "frame_id": 319,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.940877",
+          "rostro_id": 0,
+          "bbox": [
+            "147",
+            "358",
+            "172",
+            "172"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.17881039191359946,
+          "high_confidence": false,
+          "frame_id": 319,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.940877",
+          "rostro_id": 0,
+          "bbox": [
+            "147",
+            "358",
+            "172",
+            "172"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.1699642950227872,
+          "high_confidence": false,
+          "frame_id": 319,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.940877",
+          "rostro_id": 0,
+          "bbox": [
+            "147",
+            "358",
+            "172",
+            "172"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.10020038511878779,
+          "high_confidence": false,
+          "frame_id": 319,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.940877",
+          "rostro_id": 0,
+          "bbox": [
+            "147",
+            "358",
+            "172",
+            "172"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.07904727870043317,
+          "high_confidence": false,
+          "frame_id": 319,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.940877",
+          "rostro_id": 0,
+          "bbox": [
+            "147",
+            "358",
+            "172",
+            "172"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.40337660955661764,
+          "high_confidence": false,
+          "frame_id": 319,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.940877",
+          "rostro_id": 1,
+          "bbox": [
+            "130",
+            "164",
+            "230",
+            "230"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.16282960858333329,
+          "high_confidence": false,
+          "frame_id": 319,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.940877",
+          "rostro_id": 1,
+          "bbox": [
+            "130",
+            "164",
+            "230",
+            "230"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.16033811387213642,
+          "high_confidence": false,
+          "frame_id": 319,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.940877",
+          "rostro_id": 1,
+          "bbox": [
+            "130",
+            "164",
+            "230",
+            "230"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.10180265319761096,
+          "high_confidence": false,
+          "frame_id": 319,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.940877",
+          "rostro_id": 1,
+          "bbox": [
+            "130",
+            "164",
+            "230",
+            "230"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.08382395558340934,
+          "high_confidence": false,
+          "frame_id": 319,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.940877",
+          "rostro_id": 1,
+          "bbox": [
+            "130",
+            "164",
+            "230",
+            "230"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.06980597775740037,
+          "high_confidence": false,
+          "frame_id": 319,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.940877",
+          "rostro_id": 1,
+          "bbox": [
+            "130",
+            "164",
+            "230",
+            "230"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.401779745710683,
+              "high_confidence": false,
+              "frame_id": 319,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.940877"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.17881039191359946,
+              "high_confidence": false,
+              "frame_id": 319,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.940877"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.1699642950227872,
+              "high_confidence": false,
+              "frame_id": 319,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.940877"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.10020038511878779,
+              "high_confidence": false,
+              "frame_id": 319,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.940877"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.07904727870043317,
+              "high_confidence": false,
+              "frame_id": 319,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:54.940877"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "happy",
+            "emotion_es": "Feliz",
+            "confidence": 0.401779745710683,
+            "high_confidence": false,
+            "frame_id": 319,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:54.940877"
+          },
+          "num_emociones_detectadas": 5,
+          "frame_id": 319,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:54.940877",
+          "image_size": [
+            206,
+            206
+          ],
+          "distribucion_completa": {
+            "happy": 0.401779745710683,
+            "sad": 0.17881039191359946,
+            "angry": 0.048948670021953175,
+            "neutral": 0.021249233511756303,
+            "surprise": 0.07904727870043317,
+            "disgust": 0.1699642950227872,
+            "fear": 0.10020038511878779
+          },
+          "bbox": [
+            "147",
+            "358",
+            "172",
+            "172"
+          ],
+          "area": "29584"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.40337660955661764,
+              "high_confidence": false,
+              "frame_id": 319,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.940877"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.16282960858333329,
+              "high_confidence": false,
+              "frame_id": 319,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.940877"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.16033811387213642,
+              "high_confidence": false,
+              "frame_id": 319,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.940877"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.10180265319761096,
+              "high_confidence": false,
+              "frame_id": 319,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.940877"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.08382395558340934,
+              "high_confidence": false,
+              "frame_id": 319,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.940877"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.06980597775740037,
+              "high_confidence": false,
+              "frame_id": 319,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:54.940877"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "neutral",
+            "emotion_es": "Neutro",
+            "confidence": 0.40337660955661764,
+            "high_confidence": false,
+            "frame_id": 319,
+            "face_id": 1,
+            "timestamp": "2025-10-28T17:07:54.940877"
+          },
+          "num_emociones_detectadas": 6,
+          "frame_id": 319,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:54.940877",
+          "image_size": [
+            276,
+            276
+          ],
+          "distribucion_completa": {
+            "happy": 0.16282960858333329,
+            "sad": 0.01802308144949191,
+            "angry": 0.16033811387213642,
+            "neutral": 0.40337660955661764,
+            "surprise": 0.06980597775740037,
+            "disgust": 0.08382395558340934,
+            "fear": 0.10180265319761096
+          },
+          "bbox": [
+            "130",
+            "164",
+            "230",
+            "230"
+          ],
+          "area": "52900"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000319_20251028_170754_880.jpg",
+      "total_emociones_detectadas": 11
+    },
+    {
+      "frame_id": 348,
+      "timestamp": "20251028_170755_008",
+      "tiempo_video": 11.62020905923345,
+      "num_faces": 2,
+      "emociones": [
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.4112208155166398,
+          "high_confidence": false,
+          "frame_id": 348,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "rostro_id": 0,
+          "bbox": [
+            "113",
+            "205",
+            "288",
+            "288"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.16010148631114213,
+          "high_confidence": false,
+          "frame_id": 348,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "rostro_id": 0,
+          "bbox": [
+            "113",
+            "205",
+            "288",
+            "288"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.13553956566213765,
+          "high_confidence": false,
+          "frame_id": 348,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "rostro_id": 0,
+          "bbox": [
+            "113",
+            "205",
+            "288",
+            "288"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.10412554734998744,
+          "high_confidence": false,
+          "frame_id": 348,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "rostro_id": 0,
+          "bbox": [
+            "113",
+            "205",
+            "288",
+            "288"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.09306262499048787,
+          "high_confidence": false,
+          "frame_id": 348,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "rostro_id": 0,
+          "bbox": [
+            "113",
+            "205",
+            "288",
+            "288"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.06558100796407709,
+          "high_confidence": false,
+          "frame_id": 348,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "rostro_id": 0,
+          "bbox": [
+            "113",
+            "205",
+            "288",
+            "288"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.34181751877871325,
+          "high_confidence": false,
+          "frame_id": 348,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "rostro_id": 1,
+          "bbox": [
+            "145",
+            "432",
+            "212",
+            "212"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.16241880255299204,
+          "high_confidence": false,
+          "frame_id": 348,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "rostro_id": 1,
+          "bbox": [
+            "145",
+            "432",
+            "212",
+            "212"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.14756017938431962,
+          "high_confidence": false,
+          "frame_id": 348,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "rostro_id": 1,
+          "bbox": [
+            "145",
+            "432",
+            "212",
+            "212"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.11646547045807305,
+          "high_confidence": false,
+          "frame_id": 348,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "rostro_id": 1,
+          "bbox": [
+            "145",
+            "432",
+            "212",
+            "212"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.10138366883823391,
+          "high_confidence": false,
+          "frame_id": 348,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "rostro_id": 1,
+          "bbox": [
+            "145",
+            "432",
+            "212",
+            "212"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.07940132091045923,
+          "high_confidence": false,
+          "frame_id": 348,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "rostro_id": 1,
+          "bbox": [
+            "145",
+            "432",
+            "212",
+            "212"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.05095303907720894,
+          "high_confidence": false,
+          "frame_id": 348,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "rostro_id": 1,
+          "bbox": [
+            "145",
+            "432",
+            "212",
+            "212"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.4112208155166398,
+              "high_confidence": false,
+              "frame_id": 348,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.058645"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.16010148631114213,
+              "high_confidence": false,
+              "frame_id": 348,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.058645"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.13553956566213765,
+              "high_confidence": false,
+              "frame_id": 348,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.058645"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.10412554734998744,
+              "high_confidence": false,
+              "frame_id": 348,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.058645"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.09306262499048787,
+              "high_confidence": false,
+              "frame_id": 348,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.058645"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.06558100796407709,
+              "high_confidence": false,
+              "frame_id": 348,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.058645"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "neutral",
+            "emotion_es": "Neutro",
+            "confidence": 0.4112208155166398,
+            "high_confidence": false,
+            "frame_id": 348,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:55.058645"
+          },
+          "num_emociones_detectadas": 6,
+          "frame_id": 348,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "image_size": [
+            344,
+            344
+          ],
+          "distribucion_completa": {
+            "happy": 0.06558100796407709,
+            "sad": 0.13553956566213765,
+            "angry": 0.10412554734998744,
+            "neutral": 0.4112208155166398,
+            "surprise": 0.16010148631114213,
+            "disgust": 0.030368952205527988,
+            "fear": 0.09306262499048787
+          },
+          "bbox": [
+            "113",
+            "205",
+            "288",
+            "288"
+          ],
+          "area": "82944"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.34181751877871325,
+              "high_confidence": false,
+              "frame_id": 348,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.058645"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.16241880255299204,
+              "high_confidence": false,
+              "frame_id": 348,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.058645"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.14756017938431962,
+              "high_confidence": false,
+              "frame_id": 348,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.058645"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.11646547045807305,
+              "high_confidence": false,
+              "frame_id": 348,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.058645"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.10138366883823391,
+              "high_confidence": false,
+              "frame_id": 348,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.058645"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.07940132091045923,
+              "high_confidence": false,
+              "frame_id": 348,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.058645"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.05095303907720894,
+              "high_confidence": false,
+              "frame_id": 348,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.058645"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "happy",
+            "emotion_es": "Feliz",
+            "confidence": 0.34181751877871325,
+            "high_confidence": false,
+            "frame_id": 348,
+            "face_id": 1,
+            "timestamp": "2025-10-28T17:07:55.058645"
+          },
+          "num_emociones_detectadas": 7,
+          "frame_id": 348,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.058645",
+          "image_size": [
+            254,
+            254
+          ],
+          "distribucion_completa": {
+            "happy": 0.34181751877871325,
+            "sad": 0.14756017938431962,
+            "angry": 0.10138366883823391,
+            "neutral": 0.11646547045807305,
+            "surprise": 0.16241880255299204,
+            "disgust": 0.05095303907720894,
+            "fear": 0.07940132091045923
+          },
+          "bbox": [
+            "145",
+            "432",
+            "212",
+            "212"
+          ],
+          "area": "44944"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000348_20251028_170755_008.jpg",
+      "total_emociones_detectadas": 13
+    },
+    {
+      "frame_id": 377,
+      "timestamp": "20251028_170755_132",
+      "tiempo_video": 12.588559814169571,
+      "num_faces": 5,
+      "emociones": [
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.39216060623247223,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 0,
+          "bbox": [
+            "402",
+            "139",
+            "38",
+            "38"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.1528679253275523,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 0,
+          "bbox": [
+            "402",
+            "139",
+            "38",
+            "38"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.13970351136106013,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 0,
+          "bbox": [
+            "402",
+            "139",
+            "38",
+            "38"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.10115138609191808,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 0,
+          "bbox": [
+            "402",
+            "139",
+            "38",
+            "38"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.09719137366247599,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 0,
+          "bbox": [
+            "402",
+            "139",
+            "38",
+            "38"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.07555782514409617,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 0,
+          "bbox": [
+            "402",
+            "139",
+            "38",
+            "38"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.3527320792963223,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 1,
+          "bbox": [
+            "214",
+            "40",
+            "50",
+            "50"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.17295686500308524,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 1,
+          "bbox": [
+            "214",
+            "40",
+            "50",
+            "50"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.15354299867758342,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 1,
+          "bbox": [
+            "214",
+            "40",
+            "50",
+            "50"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.13969547757090262,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 1,
+          "bbox": [
+            "214",
+            "40",
+            "50",
+            "50"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.08177658399329843,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 1,
+          "bbox": [
+            "214",
+            "40",
+            "50",
+            "50"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.06022689024240355,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 1,
+          "bbox": [
+            "214",
+            "40",
+            "50",
+            "50"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.3475004885978346,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 2,
+          "bbox": [
+            "117",
+            "44",
+            "56",
+            "56"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.17199804944229521,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 2,
+          "bbox": [
+            "117",
+            "44",
+            "56",
+            "56"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.15998862468371453,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 2,
+          "bbox": [
+            "117",
+            "44",
+            "56",
+            "56"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.12869113480277233,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 2,
+          "bbox": [
+            "117",
+            "44",
+            "56",
+            "56"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.09093978732295008,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 2,
+          "bbox": [
+            "117",
+            "44",
+            "56",
+            "56"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.07394067267297542,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "rostro_id": 2,
+          "bbox": [
+            "117",
+            "44",
+            "56",
+            "56"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.39754054176937736,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 3,
+          "timestamp": "2025-10-28T17:07:55.197898",
+          "rostro_id": 3,
+          "bbox": [
+            "104",
+            "444",
+            "323",
+            "323"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.14533377783380508,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 3,
+          "timestamp": "2025-10-28T17:07:55.197898",
+          "rostro_id": 3,
+          "bbox": [
+            "104",
+            "444",
+            "323",
+            "323"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.13428325814625397,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 3,
+          "timestamp": "2025-10-28T17:07:55.197898",
+          "rostro_id": 3,
+          "bbox": [
+            "104",
+            "444",
+            "323",
+            "323"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.11183110186897144,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 3,
+          "timestamp": "2025-10-28T17:07:55.197898",
+          "rostro_id": 3,
+          "bbox": [
+            "104",
+            "444",
+            "323",
+            "323"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.10009412250504622,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 3,
+          "timestamp": "2025-10-28T17:07:55.197898",
+          "rostro_id": 3,
+          "bbox": [
+            "104",
+            "444",
+            "323",
+            "323"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.07265157622797098,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 3,
+          "timestamp": "2025-10-28T17:07:55.197898",
+          "rostro_id": 3,
+          "bbox": [
+            "104",
+            "444",
+            "323",
+            "323"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.37151051878748304,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 4,
+          "timestamp": "2025-10-28T17:07:55.197898",
+          "rostro_id": 4,
+          "bbox": [
+            "181",
+            "227",
+            "163",
+            "163"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.1846510104796554,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 4,
+          "timestamp": "2025-10-28T17:07:55.197898",
+          "rostro_id": 4,
+          "bbox": [
+            "181",
+            "227",
+            "163",
+            "163"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.17594074987126698,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 4,
+          "timestamp": "2025-10-28T17:07:55.197898",
+          "rostro_id": 4,
+          "bbox": [
+            "181",
+            "227",
+            "163",
+            "163"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.15350389204514742,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 4,
+          "timestamp": "2025-10-28T17:07:55.197898",
+          "rostro_id": 4,
+          "bbox": [
+            "181",
+            "227",
+            "163",
+            "163"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.08145914808061823,
+          "high_confidence": false,
+          "frame_id": 377,
+          "face_id": 4,
+          "timestamp": "2025-10-28T17:07:55.197898",
+          "rostro_id": 4,
+          "bbox": [
+            "181",
+            "227",
+            "163",
+            "163"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.39216060623247223,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.1528679253275523,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.13970351136106013,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.10115138609191808,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.09719137366247599,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.07555782514409617,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "disgust",
+            "emotion_es": "Disgustado",
+            "confidence": 0.39216060623247223,
+            "high_confidence": false,
+            "frame_id": 377,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:55.190750"
+          },
+          "num_emociones_detectadas": 6,
+          "frame_id": 377,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "image_size": [
+            44,
+            44
+          ],
+          "distribucion_completa": {
+            "happy": 0.13970351136106013,
+            "sad": 0.09719137366247599,
+            "angry": 0.07555782514409617,
+            "neutral": 0.1528679253275523,
+            "surprise": 0.04136737218042513,
+            "disgust": 0.39216060623247223,
+            "fear": 0.10115138609191808
+          },
+          "bbox": [
+            "402",
+            "139",
+            "38",
+            "38"
+          ],
+          "area": "1444"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.3527320792963223,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.17295686500308524,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.15354299867758342,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.13969547757090262,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.08177658399329843,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.06022689024240355,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "neutral",
+            "emotion_es": "Neutro",
+            "confidence": 0.3527320792963223,
+            "high_confidence": false,
+            "frame_id": 377,
+            "face_id": 1,
+            "timestamp": "2025-10-28T17:07:55.190750"
+          },
+          "num_emociones_detectadas": 6,
+          "frame_id": 377,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "image_size": [
+            60,
+            60
+          ],
+          "distribucion_completa": {
+            "happy": 0.06022689024240355,
+            "sad": 0.08177658399329843,
+            "angry": 0.13969547757090262,
+            "neutral": 0.3527320792963223,
+            "surprise": 0.17295686500308524,
+            "disgust": 0.15354299867758342,
+            "fear": 0.039069105216404464
+          },
+          "bbox": [
+            "214",
+            "40",
+            "50",
+            "50"
+          ],
+          "area": "2500"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.3475004885978346,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.17199804944229521,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.15998862468371453,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.12869113480277233,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.09093978732295008,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.07394067267297542,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 2,
+              "timestamp": "2025-10-28T17:07:55.190750"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "angry",
+            "emotion_es": "Enojado",
+            "confidence": 0.3475004885978346,
+            "high_confidence": false,
+            "frame_id": 377,
+            "face_id": 2,
+            "timestamp": "2025-10-28T17:07:55.190750"
+          },
+          "num_emociones_detectadas": 6,
+          "frame_id": 377,
+          "face_id": 2,
+          "timestamp": "2025-10-28T17:07:55.190750",
+          "image_size": [
+            66,
+            66
+          ],
+          "distribucion_completa": {
+            "happy": 0.02694124247745785,
+            "sad": 0.17199804944229521,
+            "angry": 0.3475004885978346,
+            "neutral": 0.09093978732295008,
+            "surprise": 0.07394067267297542,
+            "disgust": 0.12869113480277233,
+            "fear": 0.15998862468371453
+          },
+          "bbox": [
+            "117",
+            "44",
+            "56",
+            "56"
+          ],
+          "area": "3136"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.39754054176937736,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 3,
+              "timestamp": "2025-10-28T17:07:55.197898"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.14533377783380508,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 3,
+              "timestamp": "2025-10-28T17:07:55.197898"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.13428325814625397,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 3,
+              "timestamp": "2025-10-28T17:07:55.197898"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.11183110186897144,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 3,
+              "timestamp": "2025-10-28T17:07:55.197898"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.10009412250504622,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 3,
+              "timestamp": "2025-10-28T17:07:55.197898"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.07265157622797098,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 3,
+              "timestamp": "2025-10-28T17:07:55.197898"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "neutral",
+            "emotion_es": "Neutro",
+            "confidence": 0.39754054176937736,
+            "high_confidence": false,
+            "frame_id": 377,
+            "face_id": 3,
+            "timestamp": "2025-10-28T17:07:55.197898"
+          },
+          "num_emociones_detectadas": 6,
+          "frame_id": 377,
+          "face_id": 3,
+          "timestamp": "2025-10-28T17:07:55.197898",
+          "image_size": [
+            387,
+            387
+          ],
+          "distribucion_completa": {
+            "happy": 0.07265157622797098,
+            "sad": 0.10009412250504622,
+            "angry": 0.03826562164857498,
+            "neutral": 0.39754054176937736,
+            "surprise": 0.13428325814625397,
+            "disgust": 0.14533377783380508,
+            "fear": 0.11183110186897144
+          },
+          "bbox": [
+            "104",
+            "444",
+            "323",
+            "323"
+          ],
+          "area": "104329"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.37151051878748304,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 4,
+              "timestamp": "2025-10-28T17:07:55.197898"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.1846510104796554,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 4,
+              "timestamp": "2025-10-28T17:07:55.197898"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.17594074987126698,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 4,
+              "timestamp": "2025-10-28T17:07:55.197898"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.15350389204514742,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 4,
+              "timestamp": "2025-10-28T17:07:55.197898"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.08145914808061823,
+              "high_confidence": false,
+              "frame_id": 377,
+              "face_id": 4,
+              "timestamp": "2025-10-28T17:07:55.197898"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "happy",
+            "emotion_es": "Feliz",
+            "confidence": 0.37151051878748304,
+            "high_confidence": false,
+            "frame_id": 377,
+            "face_id": 4,
+            "timestamp": "2025-10-28T17:07:55.197898"
+          },
+          "num_emociones_detectadas": 5,
+          "frame_id": 377,
+          "face_id": 4,
+          "timestamp": "2025-10-28T17:07:55.197898",
+          "image_size": [
+            195,
+            195
+          ],
+          "distribucion_completa": {
+            "happy": 0.37151051878748304,
+            "sad": 0.15350389204514742,
+            "angry": 0.1846510104796554,
+            "neutral": 0.08145914808061823,
+            "surprise": 0.013342563074053296,
+            "disgust": 0.17594074987126698,
+            "fear": 0.01959211766177558
+          },
+          "bbox": [
+            "181",
+            "227",
+            "163",
+            "163"
+          ],
+          "area": "26569"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000377_20251028_170755_132.jpg",
+      "total_emociones_detectadas": 29
+    },
+    {
+      "frame_id": 406,
+      "timestamp": "20251028_170755_262",
+      "tiempo_video": 13.55691056910569,
+      "num_faces": 2,
+      "emociones": [
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.46978743116385857,
+          "high_confidence": false,
+          "frame_id": 406,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.319648",
+          "rostro_id": 0,
+          "bbox": [
+            "102",
+            "359",
+            "63",
+            "63"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.21599523305496265,
+          "high_confidence": false,
+          "frame_id": 406,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.319648",
+          "rostro_id": 0,
+          "bbox": [
+            "102",
+            "359",
+            "63",
+            "63"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.18495237939098905,
+          "high_confidence": false,
+          "frame_id": 406,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.319648",
+          "rostro_id": 0,
+          "bbox": [
+            "102",
+            "359",
+            "63",
+            "63"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.3253579903974179,
+          "high_confidence": false,
+          "frame_id": 406,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.319648",
+          "rostro_id": 1,
+          "bbox": [
+            "202",
+            "199",
+            "168",
+            "168"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.13815223005340008,
+          "high_confidence": false,
+          "frame_id": 406,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.319648",
+          "rostro_id": 1,
+          "bbox": [
+            "202",
+            "199",
+            "168",
+            "168"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.1319195425422854,
+          "high_confidence": false,
+          "frame_id": 406,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.319648",
+          "rostro_id": 1,
+          "bbox": [
+            "202",
+            "199",
+            "168",
+            "168"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.13148730938561068,
+          "high_confidence": false,
+          "frame_id": 406,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.319648",
+          "rostro_id": 1,
+          "bbox": [
+            "202",
+            "199",
+            "168",
+            "168"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.12011043868910436,
+          "high_confidence": false,
+          "frame_id": 406,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.319648",
+          "rostro_id": 1,
+          "bbox": [
+            "202",
+            "199",
+            "168",
+            "168"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.0778293553133588,
+          "high_confidence": false,
+          "frame_id": 406,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.319648",
+          "rostro_id": 1,
+          "bbox": [
+            "202",
+            "199",
+            "168",
+            "168"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.07514313361882283,
+          "high_confidence": false,
+          "frame_id": 406,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.319648",
+          "rostro_id": 1,
+          "bbox": [
+            "202",
+            "199",
+            "168",
+            "168"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.46978743116385857,
+              "high_confidence": false,
+              "frame_id": 406,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.319648"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.21599523305496265,
+              "high_confidence": false,
+              "frame_id": 406,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.319648"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.18495237939098905,
+              "high_confidence": false,
+              "frame_id": 406,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.319648"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "neutral",
+            "emotion_es": "Neutro",
+            "confidence": 0.46978743116385857,
+            "high_confidence": false,
+            "frame_id": 406,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:55.319648"
+          },
+          "num_emociones_detectadas": 3,
+          "frame_id": 406,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.319648",
+          "image_size": [
+            75,
+            75
+          ],
+          "distribucion_completa": {
+            "happy": 0.01940466625189706,
+            "sad": 0.040673102983228925,
+            "angry": 0.04963104395805672,
+            "neutral": 0.46978743116385857,
+            "surprise": 0.21599523305496265,
+            "disgust": 0.18495237939098905,
+            "fear": 0.01955614319700704
+          },
+          "bbox": [
+            "102",
+            "359",
+            "63",
+            "63"
+          ],
+          "area": "3969"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.3253579903974179,
+              "high_confidence": false,
+              "frame_id": 406,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.319648"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.13815223005340008,
+              "high_confidence": false,
+              "frame_id": 406,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.319648"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.1319195425422854,
+              "high_confidence": false,
+              "frame_id": 406,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.319648"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.13148730938561068,
+              "high_confidence": false,
+              "frame_id": 406,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.319648"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.12011043868910436,
+              "high_confidence": false,
+              "frame_id": 406,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.319648"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.0778293553133588,
+              "high_confidence": false,
+              "frame_id": 406,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.319648"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.07514313361882283,
+              "high_confidence": false,
+              "frame_id": 406,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.319648"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "happy",
+            "emotion_es": "Feliz",
+            "confidence": 0.3253579903974179,
+            "high_confidence": false,
+            "frame_id": 406,
+            "face_id": 1,
+            "timestamp": "2025-10-28T17:07:55.319648"
+          },
+          "num_emociones_detectadas": 7,
+          "frame_id": 406,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.319648",
+          "image_size": [
+            200,
+            200
+          ],
+          "distribucion_completa": {
+            "happy": 0.3253579903974179,
+            "sad": 0.1319195425422854,
+            "angry": 0.0778293553133588,
+            "neutral": 0.12011043868910436,
+            "surprise": 0.13815223005340008,
+            "disgust": 0.07514313361882283,
+            "fear": 0.13148730938561068
+          },
+          "bbox": [
+            "202",
+            "199",
+            "168",
+            "168"
+          ],
+          "area": "28224"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000406_20251028_170755_262.jpg",
+      "total_emociones_detectadas": 10
+    },
+    {
+      "frame_id": 435,
+      "timestamp": "20251028_170755_385",
+      "tiempo_video": 14.525261324041812,
+      "num_faces": 2,
+      "emociones": [
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.4150331882452666,
+          "high_confidence": false,
+          "frame_id": 435,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.442649",
+          "rostro_id": 0,
+          "bbox": [
+            "339",
+            "43",
+            "50",
+            "50"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.17419557916670803,
+          "high_confidence": false,
+          "frame_id": 435,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.442649",
+          "rostro_id": 0,
+          "bbox": [
+            "339",
+            "43",
+            "50",
+            "50"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.14948222902419478,
+          "high_confidence": false,
+          "frame_id": 435,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.442649",
+          "rostro_id": 0,
+          "bbox": [
+            "339",
+            "43",
+            "50",
+            "50"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.12455484611957918,
+          "high_confidence": false,
+          "frame_id": 435,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.442649",
+          "rostro_id": 0,
+          "bbox": [
+            "339",
+            "43",
+            "50",
+            "50"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.07613911518680386,
+          "high_confidence": false,
+          "frame_id": 435,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.442649",
+          "rostro_id": 0,
+          "bbox": [
+            "339",
+            "43",
+            "50",
+            "50"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.33561806541777095,
+          "high_confidence": false,
+          "frame_id": 435,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.442649",
+          "rostro_id": 1,
+          "bbox": [
+            "260",
+            "212",
+            "135",
+            "135"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.16079100412294767,
+          "high_confidence": false,
+          "frame_id": 435,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.442649",
+          "rostro_id": 1,
+          "bbox": [
+            "260",
+            "212",
+            "135",
+            "135"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.15163909265296824,
+          "high_confidence": false,
+          "frame_id": 435,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.442649",
+          "rostro_id": 1,
+          "bbox": [
+            "260",
+            "212",
+            "135",
+            "135"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.11888658691820896,
+          "high_confidence": false,
+          "frame_id": 435,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.442649",
+          "rostro_id": 1,
+          "bbox": [
+            "260",
+            "212",
+            "135",
+            "135"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.10806611524686807,
+          "high_confidence": false,
+          "frame_id": 435,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.442649",
+          "rostro_id": 1,
+          "bbox": [
+            "260",
+            "212",
+            "135",
+            "135"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.096321978440397,
+          "high_confidence": false,
+          "frame_id": 435,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.442649",
+          "rostro_id": 1,
+          "bbox": [
+            "260",
+            "212",
+            "135",
+            "135"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.4150331882452666,
+              "high_confidence": false,
+              "frame_id": 435,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.442649"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.17419557916670803,
+              "high_confidence": false,
+              "frame_id": 435,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.442649"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.14948222902419478,
+              "high_confidence": false,
+              "frame_id": 435,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.442649"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.12455484611957918,
+              "high_confidence": false,
+              "frame_id": 435,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.442649"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.07613911518680386,
+              "high_confidence": false,
+              "frame_id": 435,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.442649"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "surprise",
+            "emotion_es": "Sorprendido",
+            "confidence": 0.4150331882452666,
+            "high_confidence": false,
+            "frame_id": 435,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:55.442649"
+          },
+          "num_emociones_detectadas": 5,
+          "frame_id": 435,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.442649",
+          "image_size": [
+            60,
+            60
+          ],
+          "distribucion_completa": {
+            "happy": 0.14948222902419478,
+            "sad": 0.12455484611957918,
+            "angry": 0.07613911518680386,
+            "neutral": 0.17419557916670803,
+            "surprise": 0.4150331882452666,
+            "disgust": 0.040331499714006534,
+            "fear": 0.02026354254344115
+          },
+          "bbox": [
+            "339",
+            "43",
+            "50",
+            "50"
+          ],
+          "area": "2500"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.33561806541777095,
+              "high_confidence": false,
+              "frame_id": 435,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.442649"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.16079100412294767,
+              "high_confidence": false,
+              "frame_id": 435,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.442649"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.15163909265296824,
+              "high_confidence": false,
+              "frame_id": 435,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.442649"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.11888658691820896,
+              "high_confidence": false,
+              "frame_id": 435,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.442649"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.10806611524686807,
+              "high_confidence": false,
+              "frame_id": 435,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.442649"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.096321978440397,
+              "high_confidence": false,
+              "frame_id": 435,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.442649"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "surprise",
+            "emotion_es": "Sorprendido",
+            "confidence": 0.33561806541777095,
+            "high_confidence": false,
+            "frame_id": 435,
+            "face_id": 1,
+            "timestamp": "2025-10-28T17:07:55.442649"
+          },
+          "num_emociones_detectadas": 6,
+          "frame_id": 435,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.442649",
+          "image_size": [
+            161,
+            161
+          ],
+          "distribucion_completa": {
+            "happy": 0.10806611524686807,
+            "sad": 0.028677157200839076,
+            "angry": 0.11888658691820896,
+            "neutral": 0.096321978440397,
+            "surprise": 0.33561806541777095,
+            "disgust": 0.15163909265296824,
+            "fear": 0.16079100412294767
+          },
+          "bbox": [
+            "260",
+            "212",
+            "135",
+            "135"
+          ],
+          "area": "18225"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000435_20251028_170755_385.jpg",
+      "total_emociones_detectadas": 11
+    },
+    {
+      "frame_id": 464,
+      "timestamp": "20251028_170755_508",
+      "tiempo_video": 15.493612078977932,
+      "num_faces": 2,
+      "emociones": [
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.473519835473427,
+          "high_confidence": false,
+          "frame_id": 464,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.567046",
+          "rostro_id": 0,
+          "bbox": [
+            "374",
+            "569",
+            "72",
+            "72"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.17132547466338657,
+          "high_confidence": false,
+          "frame_id": 464,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.567046",
+          "rostro_id": 0,
+          "bbox": [
+            "374",
+            "569",
+            "72",
+            "72"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.15580619835403944,
+          "high_confidence": false,
+          "frame_id": 464,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.567046",
+          "rostro_id": 0,
+          "bbox": [
+            "374",
+            "569",
+            "72",
+            "72"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.07153578015780553,
+          "high_confidence": false,
+          "frame_id": 464,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.567046",
+          "rostro_id": 0,
+          "bbox": [
+            "374",
+            "569",
+            "72",
+            "72"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.06966512989543114,
+          "high_confidence": false,
+          "frame_id": 464,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.567046",
+          "rostro_id": 0,
+          "bbox": [
+            "374",
+            "569",
+            "72",
+            "72"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.4768873895743419,
+          "high_confidence": false,
+          "frame_id": 464,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.567046",
+          "rostro_id": 1,
+          "bbox": [
+            "15",
+            "56",
+            "253",
+            "253"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.2258643948125141,
+          "high_confidence": false,
+          "frame_id": 464,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.567046",
+          "rostro_id": 1,
+          "bbox": [
+            "15",
+            "56",
+            "253",
+            "253"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.13451506477695557,
+          "high_confidence": false,
+          "frame_id": 464,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.567046",
+          "rostro_id": 1,
+          "bbox": [
+            "15",
+            "56",
+            "253",
+            "253"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.07685862169906912,
+          "high_confidence": false,
+          "frame_id": 464,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.567046",
+          "rostro_id": 1,
+          "bbox": [
+            "15",
+            "56",
+            "253",
+            "253"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.473519835473427,
+              "high_confidence": false,
+              "frame_id": 464,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.567046"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.17132547466338657,
+              "high_confidence": false,
+              "frame_id": 464,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.567046"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.15580619835403944,
+              "high_confidence": false,
+              "frame_id": 464,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.567046"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.07153578015780553,
+              "high_confidence": false,
+              "frame_id": 464,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.567046"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.06966512989543114,
+              "high_confidence": false,
+              "frame_id": 464,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.567046"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "neutral",
+            "emotion_es": "Neutro",
+            "confidence": 0.473519835473427,
+            "high_confidence": false,
+            "frame_id": 464,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:55.567046"
+          },
+          "num_emociones_detectadas": 5,
+          "frame_id": 464,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.567046",
+          "image_size": [
+            86,
+            86
+          ],
+          "distribucion_completa": {
+            "happy": 0.06966512989543114,
+            "sad": 0.014362840978874032,
+            "angry": 0.17132547466338657,
+            "neutral": 0.473519835473427,
+            "surprise": 0.15580619835403944,
+            "disgust": 0.07153578015780553,
+            "fear": 0.04378474047703623
+          },
+          "bbox": [
+            "374",
+            "569",
+            "72",
+            "72"
+          ],
+          "area": "5184"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.4768873895743419,
+              "high_confidence": false,
+              "frame_id": 464,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.567046"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.2258643948125141,
+              "high_confidence": false,
+              "frame_id": 464,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.567046"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.13451506477695557,
+              "high_confidence": false,
+              "frame_id": 464,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.567046"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.07685862169906912,
+              "high_confidence": false,
+              "frame_id": 464,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.567046"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "neutral",
+            "emotion_es": "Neutro",
+            "confidence": 0.4768873895743419,
+            "high_confidence": false,
+            "frame_id": 464,
+            "face_id": 1,
+            "timestamp": "2025-10-28T17:07:55.567046"
+          },
+          "num_emociones_detectadas": 4,
+          "frame_id": 464,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.567046",
+          "image_size": [
+            303,
+            293
+          ],
+          "distribucion_completa": {
+            "happy": 0.04291254738989804,
+            "sad": 0.07685862169906912,
+            "angry": 0.13451506477695557,
+            "neutral": 0.4768873895743419,
+            "surprise": 0.02250488481769449,
+            "disgust": 0.02045709692952682,
+            "fear": 0.2258643948125141
+          },
+          "bbox": [
+            "15",
+            "56",
+            "253",
+            "253"
+          ],
+          "area": "64009"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000464_20251028_170755_508.jpg",
+      "total_emociones_detectadas": 9
+    },
+    {
+      "frame_id": 493,
+      "timestamp": "20251028_170755_638",
+      "tiempo_video": 16.461962833914054,
+      "num_faces": 2,
+      "emociones": [
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.3449424510203014,
+          "high_confidence": false,
+          "frame_id": 493,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "240",
+            "276",
+            "276"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.1580261206614583,
+          "high_confidence": false,
+          "frame_id": 493,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "240",
+            "276",
+            "276"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.13988682024694496,
+          "high_confidence": false,
+          "frame_id": 493,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "240",
+            "276",
+            "276"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.12501238108047028,
+          "high_confidence": false,
+          "frame_id": 493,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "240",
+            "276",
+            "276"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.10814680382617614,
+          "high_confidence": false,
+          "frame_id": 493,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "240",
+            "276",
+            "276"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.07155823390752653,
+          "high_confidence": false,
+          "frame_id": 493,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "240",
+            "276",
+            "276"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.05242718925712231,
+          "high_confidence": false,
+          "frame_id": 493,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "rostro_id": 0,
+          "bbox": [
+            "171",
+            "240",
+            "276",
+            "276"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.40121838925668135,
+          "high_confidence": false,
+          "frame_id": 493,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "rostro_id": 1,
+          "bbox": [
+            "162",
+            "27",
+            "300",
+            "300"
+          ]
+        },
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.1710585173016441,
+          "high_confidence": false,
+          "frame_id": 493,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "rostro_id": 1,
+          "bbox": [
+            "162",
+            "27",
+            "300",
+            "300"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.1579696918285616,
+          "high_confidence": false,
+          "frame_id": 493,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "rostro_id": 1,
+          "bbox": [
+            "162",
+            "27",
+            "300",
+            "300"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.0755321767583387,
+          "high_confidence": false,
+          "frame_id": 493,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "rostro_id": 1,
+          "bbox": [
+            "162",
+            "27",
+            "300",
+            "300"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.07287133968863051,
+          "high_confidence": false,
+          "frame_id": 493,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "rostro_id": 1,
+          "bbox": [
+            "162",
+            "27",
+            "300",
+            "300"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.0721587203450951,
+          "high_confidence": false,
+          "frame_id": 493,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "rostro_id": 1,
+          "bbox": [
+            "162",
+            "27",
+            "300",
+            "300"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.3449424510203014,
+              "high_confidence": false,
+              "frame_id": 493,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.696336"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.1580261206614583,
+              "high_confidence": false,
+              "frame_id": 493,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.696336"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.13988682024694496,
+              "high_confidence": false,
+              "frame_id": 493,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.696336"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.12501238108047028,
+              "high_confidence": false,
+              "frame_id": 493,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.696336"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.10814680382617614,
+              "high_confidence": false,
+              "frame_id": 493,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.696336"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.07155823390752653,
+              "high_confidence": false,
+              "frame_id": 493,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.696336"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.05242718925712231,
+              "high_confidence": false,
+              "frame_id": 493,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.696336"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "happy",
+            "emotion_es": "Feliz",
+            "confidence": 0.3449424510203014,
+            "high_confidence": false,
+            "frame_id": 493,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:55.696336"
+          },
+          "num_emociones_detectadas": 7,
+          "frame_id": 493,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "image_size": [
+            330,
+            330
+          ],
+          "distribucion_completa": {
+            "happy": 0.3449424510203014,
+            "sad": 0.05242718925712231,
+            "angry": 0.13988682024694496,
+            "neutral": 0.07155823390752653,
+            "surprise": 0.1580261206614583,
+            "disgust": 0.10814680382617614,
+            "fear": 0.12501238108047028
+          },
+          "bbox": [
+            "171",
+            "240",
+            "276",
+            "276"
+          ],
+          "area": "76176"
+        },
+        {
+          "emociones": [
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.40121838925668135,
+              "high_confidence": false,
+              "frame_id": 493,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.696336"
+            },
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.1710585173016441,
+              "high_confidence": false,
+              "frame_id": 493,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.696336"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.1579696918285616,
+              "high_confidence": false,
+              "frame_id": 493,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.696336"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.0755321767583387,
+              "high_confidence": false,
+              "frame_id": 493,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.696336"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.07287133968863051,
+              "high_confidence": false,
+              "frame_id": 493,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.696336"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.0721587203450951,
+              "high_confidence": false,
+              "frame_id": 493,
+              "face_id": 1,
+              "timestamp": "2025-10-28T17:07:55.696336"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "sad",
+            "emotion_es": "Triste",
+            "confidence": 0.40121838925668135,
+            "high_confidence": false,
+            "frame_id": 493,
+            "face_id": 1,
+            "timestamp": "2025-10-28T17:07:55.696336"
+          },
+          "num_emociones_detectadas": 6,
+          "frame_id": 493,
+          "face_id": 1,
+          "timestamp": "2025-10-28T17:07:55.696336",
+          "image_size": [
+            357,
+            348
+          ],
+          "distribucion_completa": {
+            "happy": 0.1579696918285616,
+            "sad": 0.40121838925668135,
+            "angry": 0.1710585173016441,
+            "neutral": 0.0755321767583387,
+            "surprise": 0.049191164821048655,
+            "disgust": 0.0721587203450951,
+            "fear": 0.07287133968863051
+          },
+          "bbox": [
+            "162",
+            "27",
+            "300",
+            "300"
+          ],
+          "area": "90000"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000493_20251028_170755_638.jpg",
+      "total_emociones_detectadas": 13
+    },
+    {
+      "frame_id": 522,
+      "timestamp": "20251028_170755_761",
+      "tiempo_video": 17.430313588850176,
+      "num_faces": 1,
+      "emociones": [
+        {
+          "emotion": "angry",
+          "emotion_es": "Enojado",
+          "confidence": 0.36570607337007666,
+          "high_confidence": false,
+          "frame_id": 522,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.812488",
+          "rostro_id": 0,
+          "bbox": [
+            "401",
+            "522",
+            "71",
+            "71"
+          ]
+        },
+        {
+          "emotion": "surprise",
+          "emotion_es": "Sorprendido",
+          "confidence": 0.16289304359851922,
+          "high_confidence": false,
+          "frame_id": 522,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.812488",
+          "rostro_id": 0,
+          "bbox": [
+            "401",
+            "522",
+            "71",
+            "71"
+          ]
+        },
+        {
+          "emotion": "sad",
+          "emotion_es": "Triste",
+          "confidence": 0.11628523576513185,
+          "high_confidence": false,
+          "frame_id": 522,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.812488",
+          "rostro_id": 0,
+          "bbox": [
+            "401",
+            "522",
+            "71",
+            "71"
+          ]
+        },
+        {
+          "emotion": "disgust",
+          "emotion_es": "Disgustado",
+          "confidence": 0.10241672781637834,
+          "high_confidence": false,
+          "frame_id": 522,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.812488",
+          "rostro_id": 0,
+          "bbox": [
+            "401",
+            "522",
+            "71",
+            "71"
+          ]
+        },
+        {
+          "emotion": "happy",
+          "emotion_es": "Feliz",
+          "confidence": 0.10103435573120262,
+          "high_confidence": false,
+          "frame_id": 522,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.812488",
+          "rostro_id": 0,
+          "bbox": [
+            "401",
+            "522",
+            "71",
+            "71"
+          ]
+        },
+        {
+          "emotion": "neutral",
+          "emotion_es": "Neutro",
+          "confidence": 0.0837034581946432,
+          "high_confidence": false,
+          "frame_id": 522,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.812488",
+          "rostro_id": 0,
+          "bbox": [
+            "401",
+            "522",
+            "71",
+            "71"
+          ]
+        },
+        {
+          "emotion": "fear",
+          "emotion_es": "Temeroso",
+          "confidence": 0.06796110552404812,
+          "high_confidence": false,
+          "frame_id": 522,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.812488",
+          "rostro_id": 0,
+          "bbox": [
+            "401",
+            "522",
+            "71",
+            "71"
+          ]
+        }
+      ],
+      "rostros": [
+        {
+          "emociones": [
+            {
+              "emotion": "angry",
+              "emotion_es": "Enojado",
+              "confidence": 0.36570607337007666,
+              "high_confidence": false,
+              "frame_id": 522,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.812488"
+            },
+            {
+              "emotion": "surprise",
+              "emotion_es": "Sorprendido",
+              "confidence": 0.16289304359851922,
+              "high_confidence": false,
+              "frame_id": 522,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.812488"
+            },
+            {
+              "emotion": "sad",
+              "emotion_es": "Triste",
+              "confidence": 0.11628523576513185,
+              "high_confidence": false,
+              "frame_id": 522,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.812488"
+            },
+            {
+              "emotion": "disgust",
+              "emotion_es": "Disgustado",
+              "confidence": 0.10241672781637834,
+              "high_confidence": false,
+              "frame_id": 522,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.812488"
+            },
+            {
+              "emotion": "happy",
+              "emotion_es": "Feliz",
+              "confidence": 0.10103435573120262,
+              "high_confidence": false,
+              "frame_id": 522,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.812488"
+            },
+            {
+              "emotion": "neutral",
+              "emotion_es": "Neutro",
+              "confidence": 0.0837034581946432,
+              "high_confidence": false,
+              "frame_id": 522,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.812488"
+            },
+            {
+              "emotion": "fear",
+              "emotion_es": "Temeroso",
+              "confidence": 0.06796110552404812,
+              "high_confidence": false,
+              "frame_id": 522,
+              "face_id": 0,
+              "timestamp": "2025-10-28T17:07:55.812488"
+            }
+          ],
+          "emocion_principal": {
+            "emotion": "angry",
+            "emotion_es": "Enojado",
+            "confidence": 0.36570607337007666,
+            "high_confidence": false,
+            "frame_id": 522,
+            "face_id": 0,
+            "timestamp": "2025-10-28T17:07:55.812488"
+          },
+          "num_emociones_detectadas": 7,
+          "frame_id": 522,
+          "face_id": 0,
+          "timestamp": "2025-10-28T17:07:55.812488",
+          "image_size": [
+            85,
+            85
+          ],
+          "distribucion_completa": {
+            "happy": 0.10103435573120262,
+            "sad": 0.11628523576513185,
+            "angry": 0.36570607337007666,
+            "neutral": 0.0837034581946432,
+            "surprise": 0.16289304359851922,
+            "disgust": 0.10241672781637834,
+            "fear": 0.06796110552404812
+          },
+          "bbox": [
+            "401",
+            "522",
+            "71",
+            "71"
+          ],
+          "area": "5041"
+        }
+      ],
+      "frame_path": "./resultados\\fotogramas_detectados\\sesion_20251028_170753\\frames\\frame_000522_20251028_170755_761.jpg",
+      "total_emociones_detectadas": 7
+    }
+  ],
+  "estadisticas_emociones": {
+    "frames_analizados": 16,
+    "total_detecciones": 187,
+    "distribucion_emociones": {
+      "happy": 28,
+      "fear": 24,
+      "disgust": 27,
+      "surprise": 24,
+      "angry": 26,
+      "sad": 28,
+      "neutral": 30
+    }
+  },
+  "audio": {
+    "audio_id": "WhatsApp Video 2025-10-20 at 19.56.50_1ebf69be",
+    "wav_path": "C:\\Users\\natal\\OneDrive\\Escritorio\\Archivos\\Ifts11\\Proyecto Final\\proyecto-streamlit\\resultados\\audio\\WhatsApp Video 2025-10-20 at 19.56.50_1ebf69be.wav",
+    "duration_s": 19.2029375,
+    "sr": 16000,
+    "voiced_ratio": 0.5421875,
+    "features": {
+      "mfcc_mean": [
+        -382.7987365722656,
+        81.95744323730469,
+        -15.716113090515137,
+        -21.63599967956543,
+        -12.063522338867188,
+        9.77796745300293,
+        -15.655409812927246,
+        14.792292594909668,
+        5.219809055328369,
+        14.778162956237793,
+        -3.6153793334960938,
+        18.076025009155273,
+        -2.2997066974639893
+      ],
+      "rms": 0.008240913972258568,
+      "tempo": 144.23076923076923
+    },
+    "emotion": "neutral",
+    "spectrogram_png": "C:\\Users\\natal\\OneDrive\\Escritorio\\Archivos\\Ifts11\\Proyecto Final\\proyecto-streamlit\\resultados\\audio\\WhatsApp Video 2025-10-20 at 19.56.50_1ebf69be_spec.png",
+    "mfcc_png": "C:\\Users\\natal\\OneDrive\\Escritorio\\Archivos\\Ifts11\\Proyecto Final\\proyecto-streamlit\\resultados\\audio\\WhatsApp Video 2025-10-20 at 19.56.50_1ebf69be_mfcc.png"
+  },
+  "recomendaciones_genericas": [
+    "🌊 Variabilidad emocional alta detectada - trabajar estrategias de estabilización",
+    "🚨 Ausencia de comunicación verbal - evaluación urgente de CAA (Comunicación Aumentativa y Alternativa)",
+    "👋 Fomentar comunicación gestual y señalamiento funcional",
+    "📱 Considerar aplicaciones de comunicación por imágenes (PECS digital)",
+    "🎯 Establecer intención comunicativa antes que forma verbal",
+    "👂 Evaluación audiológica para descartar pérdida auditiva",
+    "🔊 Trabajar proyección de voz y articulación",
+    "🎤 Considerar amplificación o sistemas FM si es necesario",
+    "📸 Baja confianza en detección emocional - considerar mejores condiciones de grabación para futuros análisis",
+    "📅 Realizar seguimiento en 2-3 semanas para evaluar progreso",
+    "👨‍👩‍👧‍👦 Involucrar a todos los cuidadores en la implementación de estrategias",
+    "📊 Documentar cambios observados para ajustar intervenciones"
+  ],
+  "recomendaciones_ia": {
+    "recomendaciones_generales": [],
+    "recomendaciones_especificas": [],
+    "actividades_sugeridas": [],
+    "objetivos_terapeuticos": [
+      "🗣️ Evaluar necesidad de sistema de comunicación aumentativa (CAA)",
+      "👋 Fomentar gestos funcionales y señalamiento",
+      "📱 Considerar aplicaciones de comunicación por intercambio de imágenes"
+    ],
+    "alertas": [],
+    "metadata": {
+      "fecha_generacion": "2025-10-28 17:07:57",
+      "diagnostico_procesado": "",
+      "nivel_confianza": "media",
+      "proxima_revision": "2 semanas"
+    },
+    "recursos": []
+  },
+  "alertas": [],
+  "nivel_prioridad": "normal",
+  "timestamp_fin": "2025-10-28T17:07:57.442621",
+  "tiempo_procesamiento": "0:00:04.043240",
+  "tiempo_procesamiento_segundos": 4.04324
+}
